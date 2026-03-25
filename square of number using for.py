@@ -1,0 +1,6 @@
+n=int(input())
+for i in range(1,n+1):
+    print(i,"square:",i*i)
+i=1
+while i<=n:
+    print(i,"square:",i*i)
